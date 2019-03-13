@@ -5,11 +5,12 @@
 ## Overview
 A tax professional will save you money. Understand differences and similarities of _Personal_ and _Business_ taxes. Common forms are:
 
-* W4 and W2
-* W9 and 1099
+* W4 and W2 for employees
+* W9 and 1099 for self-employed
 
 ## Questions
-* Wh
+* Why do we pay taxes? 
+* For every dollar you earn, what should you do with it? 
 
 ## Your Notes
 Add your-own notes here. 
