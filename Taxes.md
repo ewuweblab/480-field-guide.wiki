@@ -1,9 +1,20 @@
-# Notes
+# Taxes
 
-# Checklist
+> Talk to a Tax Professional. 
 
-* [ ] asdfasf
+## Overview
+A tax professional will save you money. Understand differences and similarities of _Personal_ and _Business_ taxes. Common forms are:
 
-# References
+* W4 and W2
+* W9 and 1099
 
-[Taxes for Small Business](https://www.lynda.com/Business-Skills-tutorials/Taxes-Small-Business/612171-2.html)
+## Questions
+* Wh
+
+## Your Notes
+Add your-own notes here. 
+
+## References
+[Taxes for Small Business][1]
+
+[1]:	https://www.lynda.com/Business-Skills-tutorials/Taxes-Small-Business/612171-2.html
